@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Janani Rathnayake — Senior Software Engineer</title>
+<meta name="description" content="Janani Rathnayake — Senior Software Engineer specializing in Java, Spring Boot, Angular and React. Open to roles in Europe, Singapore and Japan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#1F2937;
+    --accent:#2C5282;
+    --accent-light:#EBF4FF;
+    --grey:#5b6472;
+    --border:#e6e8ec;
+    --bg:#ffffff;
+    --bg-soft:#f7f8fa;
+    --max:920px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter',system-ui,-apple-system,sans-serif;
+    color:var(--navy);
+    background:var(--bg);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px;}
+
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--border);
+  }
+  nav{
+    display:flex;align-items:center;justify-content:space-between;
+    max-width:var(--max);margin:0 auto;padding:16px 24px;
+  }
+  nav .brand{font-weight:800;font-size:17px;color:var(--navy);}
+  nav ul{list-style:none;display:flex;gap:28px;}
+  nav ul a{color:var(--navy);font-weight:500;font-size:14px;}
+  nav ul a:hover{color:var(--accent);text-decoration:none;}
+
+  .hero{
+    padding:88px 0 64px;
+    background:linear-gradient(180deg,var(--accent-light) 0%, #ffffff 100%);
+  }
+  .hero .eyebrow{
+    color:var(--accent);font-weight:600;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:14px;
+  }
+  .hero h1{font-size:44px;font-weight:800;letter-spacing:-0.5px;margin-bottom:10px;}
+  .hero h2{font-size:19px;font-weight:600;color:var(--accent);margin-bottom:20px;}
+  .hero p.lead{font-size:16px;color:var(--grey);max-width:640px;margin-bottom:28px;}
+  .hero .meta{font-size:14px;color:var(--grey);margin-bottom:28px;}
+  .hero .meta strong{color:var(--navy);}
+  .cta-row{display:flex;gap:12px;flex-wrap:wrap;}
+  .btn{
+    display:inline-block;padding:11px 22px;border-radius:8px;font-weight:600;font-size:14px;
+    transition:all .15s ease;
+  }
+  .btn-primary{background:var(--navy);color:#fff;}
+  .btn-primary:hover{background:var(--accent);text-decoration:none;}
+  .btn-outline{border:1.5px solid var(--border);color:var(--navy);}
+  .btn-outline:hover{border-color:var(--accent);color:var(--accent);text-decoration:none;}
+
+  section{padding:64px 0;}
+  section.soft{background:var(--bg-soft);}
+  h3.section-title{
+    font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:8px;
+  }
+  h2.section-heading{font-size:28px;font-weight:800;margin-bottom:28px;letter-spacing:-0.3px;}
+
+  .about p{color:var(--grey);font-size:15.5px;max-width:760px;margin-bottom:14px;}
+
+  .skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 40px;}
+  .skill-cat{border-bottom:1px solid var(--border);padding-bottom:14px;}
+  .skill-cat h4{font-size:14px;font-weight:700;margin-bottom:6px;}
+  .skill-cat p{font-size:14px;color:var(--grey);}
+
+  .case{
+    background:#fff;border:1px solid var(--border);border-radius:12px;padding:30px;margin-bottom:24px;
+  }
+  .case .case-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:4px;}
+  .case h3{font-size:19px;font-weight:700;}
+  .case .dates{font-size:13px;color:var(--grey);font-style:italic;white-space:nowrap;}
+  .case .role{font-size:14px;color:var(--accent);font-weight:600;margin-bottom:16px;}
+  .case .block{margin-bottom:14px;}
+  .case .block .label{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--grey);margin-bottom:4px;}
+  .case .block p, .case .block ul{font-size:14.5px;color:#333;}
+  .case ul{padding-left:18px;}
+  .case li{margin-bottom:4px;}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;}
+  .tag{
+    background:var(--accent-light);color:var(--accent);font-size:12px;font-weight:600;
+    padding:4px 10px;border-radius:20px;
+  }
+
+  .timeline-item{margin-bottom:20px;}
+  .timeline-item h4{font-size:15px;font-weight:700;}
+  .timeline-item .dates{font-size:13px;color:var(--grey);font-style:italic;}
+  .timeline-item p{font-size:14px;color:var(--grey);margin-top:4px;}
+
+  .edu-item{margin-bottom:16px;}
+  .edu-item h4{font-size:15px;font-weight:700;}
+  .edu-item p{font-size:14px;color:var(--grey);}
+
+  footer{
+    padding:48px 0 60px;text-align:center;border-top:1px solid var(--border);
+  }
+  footer p{font-size:14px;color:var(--grey);margin-bottom:6px;}
+  footer .links{margin-top:10px;font-size:14px;}
+  footer .links a{margin:0 10px;}
+
+  @media (max-width:680px){
+    .hero h1{font-size:32px;}
+    .skills-grid{grid-template-columns:1fr;}
+    nav ul{gap:16px;}
+    nav ul li:nth-child(4){display:none;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <nav>
+    <div class="brand">Janani Rathnayake</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Open to relocation — Europe · Singapore · Japan</div>
+    <h1>Janani Rathnayake</h1>
+    <h2>Senior Software Engineer — Full-Stack (Java · Spring Boot · Angular · React)</h2>
+    <p class="lead">
+      4+ years building enterprise full-stack systems across healthcare, railway infrastructure, and
+      telecommunications — currently delivering enterprise Angular and Spring Boot platforms for a German
+      railway-technology client serving customers across Germany and North America.
+    </p>
+    <div class="meta">Based in <strong>Kalutara, Sri Lanka</strong> · Visa sponsorship required</div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="mailto:jananilavanga@gmail.com">Email Me</a>
+      <a class="btn btn-outline" href="https://www.linkedin.com/in/janani-rathnayake-190997" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn btn-outline" href="https://github.com/Janani-9719" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn-outline" href="Janani_Rathnayake_CV.docx" download>Download CV</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <h3 class="section-title">About</h3>
+    <h2 class="section-heading">Building reliable enterprise software</h2>
+    <div class="about">
+      <p>
+        I'm a Senior Software Engineer with a track record of designing high-performance Java/Spring Boot
+        backends and Angular/React frontends for regulated, high-stakes domains — healthcare platforms handling
+        patient data under NHS compliance, railway asset-management systems used across multiple countries, and
+        telecom infrastructure serving enterprise clients.
+      </p>
+      <p>
+        I focus on getting the fundamentals right: contract-first API design with OpenAPI, strong automated test
+        coverage, and secure-by-default authentication (Keycloak, JWT, MFA). I work comfortably in distributed,
+        cross-border Agile teams and use AI-assisted engineering tools (Claude, Cursor) to move faster without
+        cutting corners on quality.
+      </p>
+      <p>
+        I'm currently looking for my next senior role in Europe, Singapore, or Japan.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="soft">
+  <div class="wrap">
+    <h3 class="section-title">Experience</h3>
+    <h2 class="section-heading">Selected work</h2>
+
+    <div class="case">
+      <div class="case-head">
+        <h3>Asset Touch &amp; Spatial Asset Viewer</h3>
+        <div class="dates">Nov 2025 – Present</div>
+      </div>
+      <div class="role">Zedas GmbH — ARCADEA Group · Software Development Consultant (Contract)</div>
+      <div class="block">
+        <div class="label">The Problem</div>
+        <p>Zedas needed a scalable enterprise Angular platform for railway asset management and field
+          operations, used by customers across Germany and North America, plus a unified real-time
+          visualization layer for spatial and infrastructure assets.</p>
+      </div>
+      <div class="block">
+        <div class="label">My Role</div>
+        <ul>
+          <li>Build and maintain the Asset Web backend in Java 21 / Spring Boot, powering the Asset Touch platform's RESTful APIs and business logic.</li>
+          <li>Lead development of the Spatial Asset Viewer, with real-time data synchronization via WebSockets.</li>
+          <li>Designed OpenAPI (Swagger) contracts to align frontend and backend teams ahead of implementation.</li>
+          <li>Implemented Keycloak-based authentication and introduced Asset Touch's first integration testing framework using Testcontainers.</li>
+        </ul>
+      </div>
+      <div class="block">
+        <div class="label">Impact</div>
+        <p>Raised automated test coverage to roughly 80% across Asset Touch and Spatial Asset Viewer,
+          improving release confidence and reducing integration rework.</p>
+      </div>
+      <div class="tags">
+        <span class="tag">Java 21</span><span class="tag">Spring Boot</span><span class="tag">Angular</span>
+        <span class="tag">Keycloak</span><span class="tag">WebSockets</span><span class="tag">Testcontainers</span>
+        <span class="tag">OpenAPI</span>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="case-head">
+        <h3>MyPathWay</h3>
+        <div class="dates">Jan 2024 – Nov 2025</div>
+      </div>
+      <div class="role">Vitalhub Innovation Labs · Software Engineer → Senior Software Engineer</div>
+      <div class="block">
+        <div class="label">The Problem</div>
+        <p>Patients, clinicians, and administrators needed a single, secure, NHS-compliant platform to
+          communicate and manage care — replacing a legacy patient portal with poor performance and no
+          mobile access.</p>
+      </div>
+      <div class="block">
+        <div class="label">My Role</div>
+        <ul>
+          <li>Led development of MyPathWay, a multi-portal healthcare platform, deployed live across 3 partner hospitals.</li>
+          <li>Redesigned and rebuilt the legacy patient portal in Java Spring Boot + Thymeleaf with a scalable second-layer architecture.</li>
+          <li>Built a mobile patient portal with Hyperview for faster access to health records and appointments.</li>
+          <li>Implemented MFA and NHS-compliant integrations; conducted code reviews and mentored junior engineers.</li>
+        </ul>
+      </div>
+      <div class="block">
+        <div class="label">Impact</div>
+        <p>Improved portal performance and reliability while meeting NHS regulatory requirements for data
+          privacy and security.</p>
+      </div>
+      <div class="tags">
+        <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">MongoDB</span>
+        <span class="tag">ReactJS</span><span class="tag">Thymeleaf</span><span class="tag">Hyperview</span>
+        <span class="tag">MFA</span><span class="tag">NHS Compliance</span>
+      </div>
+    </div>
+
+    <div class="case">
+      <div class="case-head">
+        <h3>APN Management &amp; Support Service System</h3>
+        <div class="dates">Aug 2022 – Dec 2023</div>
+      </div>
+      <div class="role">Mobitel (Pvt) Ltd · Associate Software Engineer → Software Engineer</div>
+      <div class="block">
+        <div class="label">The Problem</div>
+        <p>Mobitel's telecom APN management systems needed secure backend services, optimized database
+          architecture, and a streamlined internal support tool.</p>
+      </div>
+      <div class="block">
+        <div class="label">My Role</div>
+        <ul>
+          <li>Engineered backend services in Spring Boot, Java, and OracleDB with JWT-based authentication.</li>
+          <li>Designed and optimized database architecture across MySQL, OracleDB, and Informix.</li>
+          <li>Built and deployed a Support Service System (Spring Boot + ReactJS) for internal operations.</li>
+          <li>Automated promotion-validation workflows, reducing manual review errors.</li>
+        </ul>
+      </div>
+      <div class="tags">
+        <span class="tag">Spring Boot</span><span class="tag">Java</span><span class="tag">OracleDB</span>
+        <span class="tag">MySQL</span><span class="tag">JWT</span><span class="tag">ReactJS</span>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <h4>Software Engineering Intern — Devy.io</h4>
+      <div class="dates">Jul 2021 – Jul 2022</div>
+      <p>Built and deployed full-stack applications with ReactJS, NodeJS, and MongoDB; automated data
+        collection with Puppeteer; built a budget-statement application with multi-currency support.</p>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h3 class="section-title">Skills</h3>
+    <h2 class="section-heading">Technical toolkit</h2>
+    <div class="skills-grid">
+      <div class="skill-cat">
+        <h4>Languages &amp; Frameworks</h4>
+        <p>Java (8–21), Spring Boot, Angular, ReactJS, NodeJS, Thymeleaf, JSP, Hyperview, JavaScript, HTML/CSS</p>
+      </div>
+      <div class="skill-cat">
+        <h4>Databases</h4>
+        <p>MySQL, MongoDB, OracleDB, Informix</p>
+      </div>
+      <div class="skill-cat">
+        <h4>DevOps &amp; CI/CD</h4>
+        <p>Jenkins pipelines, Docker, Git, Bitbucket, Jira</p>
+      </div>
+      <div class="skill-cat">
+        <h4>Architecture &amp; Integration</h4>
+        <p>Microservices, RESTful APIs, OpenAPI/Swagger contract design, WebSockets, Testcontainers</p>
+      </div>
+      <div class="skill-cat">
+        <h4>Security &amp; Identity</h4>
+        <p>Keycloak, JWT, Multi-Factor Authentication (MFA), NHS-compliant systems, Web Security</p>
+      </div>
+      <div class="skill-cat">
+        <h4>Practices</h4>
+        <p>Agile/Scrum, AI-assisted engineering (Claude, Cursor), IntelliJ IDEA</p>
+      </div>
+      <div class="skill-cat">
+        <h4>Languages</h4>
+        <p>English (Fluent), Sinhala (Native), Korean (Intermediate)</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education" class="soft">
+  <div class="wrap">
+    <h3 class="section-title">Education &amp; Certifications</h3>
+    <h2 class="section-heading">Background</h2>
+    <div class="edu-item">
+      <h4>BSc, Physical Science — Computer Science, Mathematics, Physics</h4>
+      <p>University of Sri Jayawardenepura — 2022</p>
+    </div>
+    <div class="edu-item">
+      <h4>Certificate, Master Java Development</h4>
+      <p>Institute of Java and Software Engineering</p>
+    </div>
+    <div class="edu-item">
+      <h4>Introduction to Containers with Docker, Kubernetes &amp; OpenShift</h4>
+      <p>IBM</p>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <p><strong>Let's talk.</strong></p>
+    <p>Open to Senior Software Engineer roles in Europe, Singapore, and Japan.</p>
+    <div class="links">
+      <a href="mailto:jananilavanga@gmail.com">jananilavanga@gmail.com</a>
+      <a href="https://www.linkedin.com/in/janani-rathnayake-190997" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/Janani-9719" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
