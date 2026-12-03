@@ -1,361 +1,965 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Janani Rathnayake — Senior Software Engineer</title>
-<meta name="description" content="Janani Rathnayake — Senior Software Engineer specializing in Java, Spring Boot, Angular and React. Open to roles in Europe, Singapore and Japan.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Janani Rathnayake, Senior Software Engineer (Java, Spring Boot)</title>
+<meta name="description" content="Senior software engineer with 4+ years of Java, Spring Boot and Angular across railway, healthcare and telecom. Cut pull-request CI time from about 11 minutes to 1 to 3. Open to relocation to Japan, Singapore and Europe.">
+<meta name="theme-color" content="#14202E">
+<meta property="og:title" content="Janani Rathnayake, Senior Software Engineer">
+<meta property="og:description" content="Software that has to work, from database to browser. Open to relocation to Japan, Singapore and Europe.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314202E'/%3E%3Ccircle cx='32' cy='32' r='12' fill='%23D9211E'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --navy:#1F2937;
-    --accent:#2C5282;
-    --accent-light:#EBF4FF;
-    --grey:#5b6472;
-    --border:#e6e8ec;
-    --bg:#ffffff;
-    --bg-soft:#f7f8fa;
-    --max:920px;
-  }
-  *{box-sizing:border-box;margin:0;padding:0;}
-  html{scroll-behavior:smooth;}
-  body{
-    font-family:'Inter',system-ui,-apple-system,sans-serif;
-    color:var(--navy);
-    background:var(--bg);
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  a{color:var(--accent);text-decoration:none;}
-  a:hover{text-decoration:underline;}
-  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px;}
+:root{
+  --concrete:#EDEFF2;
+  --paper:#FFFFFF;
+  --ink:#14202E;
+  --slate:#566274;
+  --line:#C9CFD8;
+  --signal:#D9211E;
+  --board:#1A222C;
+  --flap:#2B3745;
+  --amber:#FFC233;
+  --mist:#B8C2CF;
+  --wrap:1180px;
+  --gutter:clamp(20px,4vw,48px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--concrete);color:var(--ink);
+  font-family:"Archivo",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:1.0625rem;line-height:1.6;font-variant-numeric:tabular-nums;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3{font-stretch:122%;font-weight:800;line-height:1.08;letter-spacing:-.015em;margin:0}
+h4{margin:0}
+p{margin:0}
+a{color:inherit}
+ul,ol{margin:0;padding:0}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:absolute;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:6px;z-index:20}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--signal);outline-offset:3px;border-radius:3px}
+.on-ink :focus-visible{outline-color:var(--amber)}
+.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:var(--gutter)}
 
-  header.site{
-    position:sticky;top:0;z-index:50;
-    background:rgba(255,255,255,0.92);
-    backdrop-filter:blur(8px);
-    border-bottom:1px solid var(--border);
-  }
-  nav{
-    display:flex;align-items:center;justify-content:space-between;
-    max-width:var(--max);margin:0 auto;padding:16px 24px;
-  }
-  nav .brand{font-weight:800;font-size:17px;color:var(--navy);}
-  nav ul{list-style:none;display:flex;gap:28px;}
-  nav ul a{color:var(--navy);font-weight:500;font-size:14px;}
-  nav ul a:hover{color:var(--accent);text-decoration:none;}
+/* header */
+.bar{position:sticky;top:0;z-index:10;background:rgba(237,239,242,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar-in{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:64px}
+.mark{white-space:nowrap;display:flex;align-items:center;gap:10px;text-decoration:none;font-stretch:125%;font-weight:800;letter-spacing:-.01em}
+.mark::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--signal);box-shadow:0 0 0 3px var(--concrete),0 0 0 5px var(--ink)}
+.nav{display:flex;align-items:center;gap:28px}
+.nav a{text-decoration:none;font-size:.95rem;font-weight:500;color:var(--slate);transition:color .15s}
+.nav a:hover{color:var(--ink)}
+.nav .btn,.nav .btn:hover{color:#fff}
 
-  .hero{
-    padding:88px 0 64px;
-    background:linear-gradient(180deg,var(--accent-light) 0%, #ffffff 100%);
-  }
-  .hero .eyebrow{
-    color:var(--accent);font-weight:600;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:14px;
-  }
-  .hero h1{font-size:44px;font-weight:800;letter-spacing:-0.5px;margin-bottom:10px;}
-  .hero h2{font-size:19px;font-weight:600;color:var(--accent);margin-bottom:20px;}
-  .hero p.lead{font-size:16px;color:var(--grey);max-width:640px;margin-bottom:28px;}
-  .hero .meta{font-size:14px;color:var(--grey);margin-bottom:28px;}
-  .hero .meta strong{color:var(--navy);}
-  .cta-row{display:flex;gap:12px;flex-wrap:wrap;}
-  .btn{
-    display:inline-block;padding:11px 22px;border-radius:8px;font-weight:600;font-size:14px;
-    transition:all .15s ease;
-  }
-  .btn-primary{background:var(--navy);color:#fff;}
-  .btn-primary:hover{background:var(--accent);text-decoration:none;}
-  .btn-outline{border:1.5px solid var(--border);color:var(--navy);}
-  .btn-outline:hover{border-color:var(--accent);color:var(--accent);text-decoration:none;}
+/* buttons */
+.btn{white-space:nowrap;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:6px;background:var(--signal);color:#fff;font-weight:600;font-size:.95rem;text-decoration:none;border:2px solid var(--signal);transition:background .15s,border-color .15s,color .15s}
+.btn:hover{background:#B81A17;border-color:#B81A17}
+.btn-quiet{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn-quiet:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+.on-ink .btn-quiet{color:#fff;border-color:#fff}
+.on-ink .btn-quiet:hover{background:#fff;border-color:#fff;color:var(--ink)}
 
-  section{padding:64px 0;}
-  section.soft{background:var(--bg-soft);}
-  h3.section-title{
-    font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:8px;
-  }
-  h2.section-heading{font-size:28px;font-weight:800;margin-bottom:28px;letter-spacing:-0.3px;}
+/* sections */
+.sec{padding-block:clamp(64px,9vw,112px);scroll-margin-top:64px}
+.sec-white{background:var(--paper)}
+.sec-ink{background:var(--ink);color:#fff}
+.split{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:clamp(24px,5vw,72px)}
+.split > h2{font-size:1.5rem}
+.lede-s{max-width:40em;color:var(--slate)}
 
-  .about p{color:var(--grey);font-size:15.5px;max-width:760px;margin-bottom:14px;}
+/* hero */
+.hero{padding-block:clamp(48px,8vw,104px) clamp(56px,8vw,96px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(36px,6vw,80px);align-items:center}
+.hero h1{font-size:clamp(2.3rem,4.9vw,4rem);font-stretch:112%;letter-spacing:-.025em}
+.hero-lede{margin-top:28px;max-width:34em;font-size:1.15rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.hero-where{margin-top:20px;color:var(--slate);font-size:.95rem}
 
-  .skills-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px 40px;}
-  .skill-cat{border-bottom:1px solid var(--border);padding-bottom:14px;}
-  .skill-cat h4{font-size:14px;font-weight:700;margin-bottom:6px;}
-  .skill-cat p{font-size:14px;color:var(--grey);}
+/* departure board */
+.board{margin:0;background:var(--board);border-radius:10px;padding:clamp(20px,3vw,28px);color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 18px 40px -22px rgba(20,32,46,.7)}
+.board-title{display:flex;align-items:center;gap:10px;margin:0 0 18px;font-stretch:115%;font-weight:700;font-size:1rem}
+.board-title::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--amber)}
+.board ul{list-style:none}
+.board li{padding:16px 0;border-top:1px solid #2C3846}
+.board .dest{font-size:clamp(.95rem,1.9vw,1.15rem);font-weight:700}
+.board .role{margin-top:8px;font-size:clamp(.66rem,1.3vw,.78rem);font-weight:600;opacity:.82}
+.board-note{margin-top:4px;padding-top:16px;border-top:1px solid #2C3846;font-size:.9rem;color:var(--amber)}
+.flaps{display:flex;flex-wrap:wrap;gap:2px;color:var(--amber);text-transform:uppercase;letter-spacing:.02em}
+.cell{display:inline-block;width:.78em;height:1.5em;line-height:1.5em;text-align:center;border-radius:2px;background:
+  linear-gradient(transparent calc(50% - .5px),#0F151C calc(50% - .5px) calc(50% + .5px),transparent calc(50% + .5px)),var(--flap)}
+.cell-gap{width:.4em;background:none}
 
-  .case{
-    background:#fff;border:1px solid var(--border);border-radius:12px;padding:30px;margin-bottom:24px;
-  }
-  .case .case-head{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin-bottom:4px;}
-  .case h3{font-size:19px;font-weight:700;}
-  .case .dates{font-size:13px;color:var(--grey);font-style:italic;white-space:nowrap;}
-  .case .role{font-size:14px;color:var(--accent);font-weight:600;margin-bottom:16px;}
-  .case .block{margin-bottom:14px;}
-  .case .block .label{font-size:11px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--grey);margin-bottom:4px;}
-  .case .block p, .case .block ul{font-size:14.5px;color:#333;}
-  .case ul{padding-left:18px;}
-  .case li{margin-bottom:4px;}
-  .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;}
-  .tag{
-    background:var(--accent-light);color:var(--accent);font-size:12px;font-weight:600;
-    padding:4px 10px;border-radius:20px;
-  }
+/* proof band */
+.band{padding-block:clamp(44px,6vw,72px)}
+.band-lead{max-width:40em;color:var(--mist);margin-bottom:32px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:32px}
+.stat{border-left:3px solid var(--signal);padding-left:18px}
+.stat .num{display:block;font-size:clamp(2.1rem,3.8vw,3.1rem);font-stretch:122%;font-weight:800;line-height:1;letter-spacing:-.02em}
+.stat .lab{display:block;margin-top:12px;color:var(--mist);font-size:.95rem;max-width:19em}
 
-  .timeline-item{margin-bottom:20px;}
-  .timeline-item h4{font-size:15px;font-weight:700;}
-  .timeline-item .dates{font-size:13px;color:var(--grey);font-style:italic;}
-  .timeline-item p{font-size:14px;color:var(--grey);margin-top:4px;}
+/* about */
+.about p{max-width:38em}
+.about p + p{margin-top:1.1em}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px 40px;margin:44px 0 0}
+.facts dt{font-weight:700;font-size:.95rem}
+.facts dd{margin:4px 0 0;color:var(--slate);font-size:.98rem}
 
-  .edu-item{margin-bottom:16px;}
-  .edu-item h4{font-size:15px;font-weight:700;}
-  .edu-item p{font-size:14px;color:var(--grey);}
+/* case studies */
+.case{background:var(--concrete);border-radius:10px;padding:clamp(24px,4vw,44px)}
+.case + .case{margin-top:28px}
+.case-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.case-head h3{font-size:clamp(1.5rem,2.8vw,2.1rem)}
+.case-head .sub{margin-top:8px;color:var(--slate)}
+.tag{border:1.5px solid var(--ink);border-radius:999px;padding:2px 12px;font-size:.85rem;font-weight:600;white-space:nowrap;margin-top:4px}
+.case-body{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,64px);margin-top:28px}
+.case h4{margin:24px 0 8px;font-size:1rem;font-weight:700}
+.case h4:first-child{margin-top:0}
+.case-text p,.case-text ul{max-width:36em}
+.case-text ul{list-style:disc;padding-left:1.2em}
+.case-text li{margin-top:7px}
+.result{margin-top:24px;padding:14px 18px;border-left:4px solid var(--signal);background:var(--paper);border-radius:0 6px 6px 0;max-width:36em;font-weight:500}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;margin:26px 0 0;font-size:.95rem;max-width:36em}
+.meta dt{font-weight:700}
+.meta dd{margin:0;color:var(--slate)}
+.viz{background:var(--paper);border-radius:8px;padding:clamp(18px,2.5vw,26px);align-self:start;margin:0}
+.viz-title{font-weight:700;font-size:.95rem;margin:0 0 16px}
+.viz svg{display:block;width:100%;height:auto}
+.viz + .viz{margin-top:16px}
 
-  footer{
-    padding:48px 0 60px;text-align:center;border-top:1px solid var(--border);
-  }
-  footer p{font-size:14px;color:var(--grey);margin-bottom:6px;}
-  footer .links{margin-top:10px;font-size:14px;}
-  footer .links a{margin:0 10px;}
+/* diagram styling */
+.d-box{fill:#fff;stroke:var(--ink);stroke-width:2}
+.d-hot{stroke:var(--signal)}
+.d-soft{fill:var(--concrete);stroke:none}
+.d-line{stroke:var(--ink);stroke-width:2;fill:none}
+.d-dash{stroke:var(--slate);stroke-width:2;stroke-dasharray:5 5;fill:none}
+.d-arrow{fill:var(--ink)}
+.d-t{font-size:15px;font-weight:700;fill:var(--ink)}
+.d-s{font-size:13px;fill:var(--slate)}
+.d-l{font-size:12.5px;font-weight:600;fill:var(--slate)}
 
-  @media (max-width:680px){
-    .hero h1{font-size:32px;}
-    .skills-grid{grid-template-columns:1fr;}
-    nav ul{gap:16px;}
-    nav ul li:nth-child(4){display:none;}
-  }
+/* before and after bars */
+.cmp{display:grid;gap:18px;margin:0;padding:0;list-style:none}
+.cmp-top{display:flex;justify-content:space-between;gap:12px;font-size:.92rem;font-weight:600;margin-bottom:6px}
+.cmp-top span:last-child{color:var(--slate);font-weight:500}
+.track{position:relative;height:14px;background:#DCE1E8;border-radius:7px;overflow:hidden}
+.fill{position:absolute;left:0;top:0;bottom:0;border-radius:7px}
+.fill-before{background:#8693A4}
+.fill-after{background:var(--signal)}
+.legend{display:flex;gap:18px;margin-top:14px;font-size:.88rem;color:var(--slate)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+
+/* pipeline */
+.wide{margin-top:32px;padding-top:28px;border-top:1px solid var(--line)}
+.linemap{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:20px}
+.linemap li{position:relative;padding:38px 16px 0 0}
+.linemap li::before{content:"";position:absolute;z-index:1;left:0;top:6px;width:20px;height:20px;border-radius:50%;background:var(--paper);border:4px solid var(--ink)}
+.linemap li::after{content:"";position:absolute;left:20px;right:0;top:14px;height:4px;background:var(--signal)}
+.linemap li:last-child::after{display:none}
+.linemap li:last-child::before{background:var(--signal)}
+.linemap b{display:block}
+.linemap span{display:block;margin-top:2px;color:var(--slate);font-size:.92rem}
+
+/* layers */
+.layers{list-style:none;position:relative;padding-left:34px}
+.layers::before{content:"";position:absolute;left:8px;top:10px;bottom:10px;width:3px;background:var(--ink);border-radius:2px}
+.layers li{position:relative;padding:0 0 22px}
+.layers li:last-child{padding-bottom:0}
+.layers li::before{content:"";position:absolute;left:-34px;top:5px;width:19px;height:19px;border-radius:50%;background:var(--paper);border:3px solid var(--ink)}
+.layers li.final::before{background:var(--signal);border-color:var(--signal)}
+.layers b{display:block}
+.layers span{display:block;color:var(--slate);font-size:.95rem;margin-top:2px}
+
+/* compact project */
+.compact{margin-top:28px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,56px);padding-top:28px;border-top:2px solid var(--ink)}
+.compact h3{font-size:1.3rem}
+.compact .co{margin-top:6px;color:var(--slate);font-size:.95rem}
+.compact ul{list-style:disc;padding-left:1.2em;max-width:40em}
+.compact li{margin-top:7px}
+.compact li:first-child{margin-top:0}
+
+/* skills callout */
+.callout{padding-block:clamp(48px,7vw,80px)}
+.callout-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,72px);align-items:start}
+.callout h2{font-size:clamp(1.6rem,3vw,2.3rem)}
+.callout p{color:var(--mist);max-width:34em}
+.callout strong{color:#fff}
+.skillcards{list-style:none;display:grid;gap:14px}
+.skillcards li{border:1.5px solid #34455A;border-radius:8px;padding:16px 18px}
+.skillcards b{display:block}
+.skillcards span{display:block;margin-top:4px;color:var(--mist);font-size:.95rem}
+
+/* experience rail */
+.rail{list-style:none;position:relative;padding-left:40px;margin-top:8px}
+.stop{position:relative;display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:8px clamp(20px,4vw,48px);padding-bottom:56px}
+.stop:last-child{padding-bottom:0}
+.stop::before{content:"";position:absolute;z-index:1;left:-40px;top:6px;width:22px;height:22px;border-radius:50%;background:var(--paper);border:4px solid var(--ink)}
+.stop::after{content:"";position:absolute;left:-31px;top:28px;bottom:-6px;width:4px;background:var(--signal)}
+.stop:last-child::after{display:none}
+.stop.now::before{background:var(--signal)}
+.when{font-weight:600;font-size:.95rem;padding-top:4px}
+.when small{display:block;margin-top:2px;font-weight:400;color:var(--slate);font-size:.9rem}
+.stop h3{font-size:1.3rem;letter-spacing:-.01em}
+.stop .at{margin-top:4px;color:var(--slate)}
+.stop ul{margin-top:16px;padding-left:1.2em;max-width:42em}
+.stop li{margin-top:8px}
+
+/* skills */
+.strong{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:28px 32px}
+.strong li{border-top:3px solid var(--ink);padding-top:14px}
+.strong b{display:block;font-stretch:112%;font-size:1.05rem}
+.strong span{display:block;margin-top:6px;color:var(--slate);font-size:.95rem}
+.alsoh{margin:48px 0 20px;font-size:1.05rem;font-stretch:112%;font-weight:800}
+.also{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:26px 40px}
+.also h3{font-size:.98rem;letter-spacing:0;font-stretch:110%}
+.also p{margin-top:6px;color:var(--slate)}
+
+/* education */
+.edu b{display:block}
+.edu .sm{color:var(--slate)}
+.edu + .edu{margin-top:22px}
+.lang{width:100%;max-width:34em;table-layout:fixed;border-collapse:collapse;margin-top:10px;font-size:.95rem}
+.lang th,.lang td{padding:8px 12px 8px 0;text-align:left;border-bottom:1px solid var(--line)}
+.lang th{font-weight:600;color:var(--slate)}
+.lang td{font-weight:700}
+
+/* contact */
+.contact h2{font-size:clamp(2rem,4.4vw,3.4rem);max-width:15em;letter-spacing:-.025em}
+.contact .mail{display:inline-block;margin-top:28px;font-size:clamp(1.15rem,2.4vw,1.6rem);font-weight:600;font-stretch:112%;text-decoration-thickness:3px;text-underline-offset:6px;text-decoration-color:var(--signal)}
+.contact .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+
+footer{padding-block:28px;color:var(--slate);font-size:.9rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+
+
+/* interactive */
+.stackbtns{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:20px}
+.stackbtns li{position:relative;padding:38px 8px 0 0}
+.stackbtns li::before{content:"";position:absolute;z-index:1;left:0;top:6px;width:20px;height:20px;border-radius:50%;background:var(--paper);border:4px solid var(--ink);transition:background .15s,transform .15s}
+.stackbtns li::after{content:"";position:absolute;left:20px;right:0;top:14px;height:4px;background:var(--signal)}
+.stackbtns li:last-child::after{display:none}
+.stackbtns li.on::before{background:var(--signal);border-color:var(--signal);transform:scale(1.25)}
+.stackbtns button{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;padding:2px 0 8px;border-bottom:3px solid transparent}
+.stackbtns button:hover b{text-decoration:underline;text-decoration-color:var(--signal);text-decoration-thickness:3px;text-underline-offset:4px}
+.stackbtns li.on button{border-bottom-color:var(--signal)}
+.stackbtns button:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.stackbtns b{display:block}
+.stackbtns span{display:block;margin-top:2px;color:var(--slate);font-size:.92rem}
+.stackpanel{margin-top:24px;background:var(--concrete);border-left:4px solid var(--signal);border-radius:0 8px 8px 0;padding:20px 24px;min-height:7.5rem}
+.stackpanel h3{font-size:1.15rem;font-stretch:115%}
+.stackpanel ul{margin-top:10px;padding-left:1.2em;max-width:46em}
+.stackpanel li{margin-top:6px}
+.stackpanel.pop{animation:pop .28s ease-out}
+@keyframes pop{from{opacity:.0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.hint{margin-top:18px;color:var(--slate);font-size:.92rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{all:unset;box-sizing:border-box;cursor:pointer;min-height:40px;display:inline-flex;align-items:center;padding:0 16px;border:2px solid var(--ink);border-radius:999px;font-weight:600;font-size:.92rem;transition:background .15s,color .15s}
+.chip:hover{background:var(--concrete)}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff}
+.chip:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.replay{all:unset;box-sizing:border-box;cursor:pointer;margin-top:14px;display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:2px solid var(--ink);border-radius:6px;font-weight:600;font-size:.88rem}
+.replay:hover{background:var(--ink);color:#fff}
+.replay:focus-visible{outline:3px solid var(--signal);outline-offset:3px}
+.fill{transition:width 1.1s cubic-bezier(.2,.7,.2,1)}
+.case[hidden],.compact[hidden]{display:none}
+@media (max-width:760px){
+  .stackbtns{grid-template-columns:minmax(0,1fr)}
+  .stackbtns li{padding:0 0 14px 38px}
+  .stackbtns li::before{top:4px}
+  .stackbtns li::after{left:8px;right:auto;top:26px;bottom:-4px;width:4px;height:auto}
+  .stackbtns li:last-child{padding-bottom:0}
+}
+@media (prefers-reduced-motion:reduce){.stackpanel.pop{animation:none}.fill{transition:none}}
+
+/* responsive */
+@media (max-width:960px){
+  .hero-grid,.case-body,.callout-grid{grid-template-columns:minmax(0,1fr)}
+  .compact{grid-template-columns:minmax(0,1fr);gap:12px}
+}
+@media (max-width:760px){
+  .nav a:not(.btn){display:none}
+  .bar-in{gap:12px}
+  .mark{font-size:.95rem;font-stretch:112%}
+  .nav .btn{min-height:40px;padding:0 14px;font-size:.88rem}
+  .split,.stop{grid-template-columns:minmax(0,1fr)}
+  .split > h2{margin-bottom:-8px}
+  .stop{gap:4px}
+  .rail{padding-left:34px}
+  .stop::before{left:-34px;width:20px;height:20px}
+  .stop::after{left:-26px;top:26px}
+  .case-head{flex-direction:column;gap:10px}
+  .linemap{grid-template-columns:minmax(0,1fr)}
+  .linemap li{padding:0 0 22px 38px}
+  .linemap li:last-child{padding-bottom:0}
+  .linemap li::before{top:4px}
+  .linemap li::after{left:8px;right:auto;top:26px;bottom:-4px;width:4px;height:auto}
+  body{font-size:1rem}
+  .lang{font-size:.82rem}
+  .lang th,.lang td{padding-right:4px;overflow-wrap:anywhere}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="site">
-  <nav>
-    <div class="brand">Janani Rathnayake</div>
-    <ul>
-      <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="mark" href="#top">Janani Rathnayake</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <a class="btn" href="Janani_Rathnayake_CV.pdf">Download CV</a>
+    </nav>
+  </div>
 </header>
 
-<section class="hero">
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Software that has to work, from database to browser.</h1>
+      <p class="hero-lede">I'm Janani, a senior software engineer with 4+ years across Java, Spring Boot, Angular and React. I build the services, screens and pipelines for railways, hospitals and telecoms. At Zedas GmbH I cut pull-request CI test time from about 11 minutes to 1 to 3.</p>
+      <div class="hero-cta">
+        <a class="btn" href="mailto:jananilavanga@gmail.com">Email me</a>
+        <a class="btn btn-quiet" href="#work">See my work</a>
+      </div>
+      <p class="hero-where">Based in Kalutara, Sri Lanka. English at CEFR level C1 to C2.</p>
+    </div>
+
+    <figure class="board" style="margin:0">
+      <figcaption class="board-title">Open to relocation</figcaption>
+      <ul>
+        <li>
+          <span class="sr">Tokyo, Japan: senior Java backend roles</span>
+          <div class="dest flaps" data-text="Tokyo, Japan" aria-hidden="true">Tokyo, Japan</div>
+          <div class="role flaps" data-text="Senior Java backend" aria-hidden="true">Senior Java backend</div>
+        </li>
+        <li>
+          <span class="sr">Singapore: senior software engineer roles</span>
+          <div class="dest flaps" data-text="Singapore" aria-hidden="true">Singapore</div>
+          <div class="role flaps" data-text="Senior software engineer" aria-hidden="true">Senior software engineer</div>
+        </li>
+        <li>
+          <span class="sr">Europe: senior software engineer roles</span>
+          <div class="dest flaps" data-text="Europe" aria-hidden="true">Europe</div>
+          <div class="role flaps" data-text="Senior software engineer" aria-hidden="true">Senior software engineer</div>
+        </li>
+      </ul>
+      <p class="board-note">Visa sponsorship needed</p>
+    </figure>
+  </div>
+</section>
+
+<section class="band sec-ink on-ink" aria-label="Results at Zedas GmbH">
   <div class="wrap">
-    <div class="eyebrow">Open to relocation — Europe · Singapore · Japan</div>
-    <h1>Janani Rathnayake</h1>
-    <h2>Senior Software Engineer — Full-Stack (Java · Spring Boot · Angular · React)</h2>
-    <p class="lead">
-      4+ years building enterprise full-stack systems across healthcare, railway infrastructure, and
-      telecommunications — currently delivering enterprise Angular and Spring Boot platforms for a German
-      railway-technology client serving customers across Germany and North America.
-    </p>
-    <div class="meta">Based in <strong>Kalutara, Sri Lanka</strong> · Visa sponsorship required</div>
-    <div class="cta-row">
-      <a class="btn btn-primary" href="mailto:jananilavanga@gmail.com">Email Me</a>
-      <a class="btn btn-outline" href="https://www.linkedin.com/in/janani-rathnayake-190997" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn btn-outline" href="https://github.com/Janani-9719" target="_blank" rel="noopener">GitHub</a>
-      <a class="btn btn-outline" href="Janani_Rathnayake_CV.pdf" download>Download CV</a>
+    <p class="band-lead">Results from my current work at Zedas GmbH, on a railway asset platform used by customers in Germany and North America.</p>
+    <div class="stats">
+      <div class="stat"><span class="num">1 to 3 min</span><span class="lab">Pull-request CI test time, down from about 11 minutes</span></div>
+      <div class="stat"><span class="num" data-count="5000" data-prefix="~">~5,000</span><span class="lab">Jest unit tests in Asset Touch, an Nx monorepo of about 1,000 source files</span></div>
+      <div class="stat"><span class="num" data-count="19">19</span><span class="lab">Projects now behind a coverage gate, up from none</span></div>
+      <div class="stat"><span class="num" data-count="4">4</span><span class="lab">Repositories where I introduced DevSecOps controls</span></div>
     </div>
   </div>
 </section>
 
-<section id="about">
+<section class="sec sec-white" aria-labelledby="stack-h" style="padding-block:clamp(48px,7vw,80px)">
   <div class="wrap">
-    <h3 class="section-title">About</h3>
-    <h2 class="section-heading">Building reliable enterprise software</h2>
-    <div class="about">
-      <p>
-        I'm a Senior Software Engineer with a track record of designing high-performance Java/Spring Boot
-        backends and Angular/React frontends for regulated, high-stakes domains — healthcare platforms handling
-        patient data under NHS compliance, railway asset-management systems used across multiple countries, and
-        telecom infrastructure serving enterprise clients.
-      </p>
-      <p>
-        I focus on getting the fundamentals right: contract-first API design with OpenAPI, strong automated test
-        coverage, and secure-by-default authentication (Keycloak, JWT, MFA). I work comfortably in distributed,
-        cross-border Agile teams and use AI-assisted engineering tools (Claude, Cursor) to move faster without
-        cutting corners on quality.
-      </p>
-      <p>
-        I'm currently looking for my next senior role in Europe, Singapore, or Japan.
-      </p>
+    <div class="split" style="margin-bottom:12px">
+      <h2 id="stack-h">The whole stack</h2>
+      <p class="lede-s">I work on every layer a change touches. Pick one to see the work behind it.</p>
+    </div>
+    <ol class="stackbtns" id="stackbtns">
+      <li class="on"><button type="button" data-layer="browser" aria-pressed="true" aria-controls="stackpanel"><b>Browser</b><span>Angular and TypeScript, React, mobile with Hyperview</span></button></li>
+      <li><button type="button" data-layer="service" aria-pressed="false" aria-controls="stackpanel"><b>Service</b><span>Java 21, Spring Boot, REST APIs and WebSockets</span></button></li>
+      <li><button type="button" data-layer="data" aria-pressed="false" aria-controls="stackpanel"><b>Data</b><span>Oracle Spatial, MySQL, MongoDB, Liquibase</span></button></li>
+      <li><button type="button" data-layer="security" aria-pressed="false" aria-controls="stackpanel"><b>Security</b><span>Keycloak, JWT, multi-factor authentication</span></button></li>
+      <li><button type="button" data-layer="pipeline" aria-pressed="false" aria-controls="stackpanel"><b>Pipeline</b><span>Jenkins, GitHub Actions, Docker, quality gates</span></button></li>
+    </ol>
+    <div class="stackpanel" id="stackpanel" aria-live="polite"></div>
+    <p class="hint">Select a layer to see what I did there.</p>
+  </div>
+</section>
+
+<section class="sec about" id="about">
+  <div class="wrap split">
+    <h2>About</h2>
+    <div>
+      <p>I build enterprise software end to end: Java and Spring Boot services, Angular and React interfaces, and the pipelines that ship them. I've worked in three industries where reliability and security are not optional: railway infrastructure, an NHS patient platform and telecom.</p>
+      <p>My strongest habit is making systems safer to change: automated tests, coverage gates, secure authentication and CI that gives fast feedback. I also build AI agent workflows with Claude Code, and my team of 5 uses 4 of my custom skills daily.</p>
+      <dl class="facts">
+        <div><dt>Focus</dt><dd>Java 21, Spring Boot, REST APIs and WebSockets</dd></div>
+        <div><dt>Industries</dt><dd>Railway, healthcare and telecommunications</dd></div>
+        <div><dt>Team setup</dt><dd>Remote Scrum team based in Germany, working with Product Owners and Business Analysts</dd></div>
+        <div><dt>Looking for</dt><dd>Senior software engineering roles, Java backend or full-stack, in Japan, Singapore and Europe</dd></div>
+      </dl>
+      <h3 class="alsoh" style="margin-top:56px">How I work</h3>
+      <ul class="strong">
+        <li><b>I make change safe</b><span>Tests first, coverage gates in CI and fast feedback, so the team ships without fear. This is how CI went from 11 minutes to 1 to 3.</span></li>
+        <li><b>I treat security as a feature</b><span>Secret scanning, protected branches, Keycloak fixes and MFA on an NHS platform.</span></li>
+        <li><b>I share what works</b><span>I mentor junior engineers, lead code reviews and package team habits into Claude Code skills.</span></li>
+      </ul>
     </div>
   </div>
 </section>
 
-<section id="experience" class="soft">
+<section class="sec sec-white" id="work">
   <div class="wrap">
-    <h3 class="section-title">Experience</h3>
-    <h2 class="section-heading">Selected work</h2>
-
-    <div class="case">
-      <div class="case-head">
-        <h3>Asset Touch &amp; Spatial Asset Viewer</h3>
-        <div class="dates">Nov 2025 – Present</div>
-      </div>
-      <div class="role">Zedas GmbH — ARCADEA Group · Software Development Consultant (Contract)</div>
-      <div class="block">
-        <div class="label">The Problem</div>
-        <p>Zedas needed a scalable enterprise Angular platform for railway asset management and field
-          operations, used by customers across Germany and North America, plus a unified real-time
-          visualization layer for spatial and infrastructure assets.</p>
-      </div>
-      <div class="block">
-        <div class="label">My Role</div>
-        <ul>
-          <li>Build and maintain the Asset Web backend in Java 21 / Spring Boot, powering the Asset Touch platform's RESTful APIs and business logic.</li>
-          <li>Lead development of the Spatial Asset Viewer, with real-time data synchronization via WebSockets.</li>
-          <li>Designed OpenAPI (Swagger) contracts to align frontend and backend teams ahead of implementation.</li>
-          <li>Implemented Keycloak-based authentication and introduced Asset Touch's first integration testing framework using Testcontainers.</li>
-        </ul>
-      </div>
-      <div class="block">
-        <div class="label">Impact</div>
-        <p>Raised automated test coverage to roughly 80% across Asset Touch and Spatial Asset Viewer,
-          improving release confidence and reducing integration rework.</p>
-      </div>
-      <div class="tags">
-        <span class="tag">Java 21</span><span class="tag">Spring Boot</span><span class="tag">Angular</span>
-        <span class="tag">Keycloak</span><span class="tag">WebSockets</span><span class="tag">Testcontainers</span>
-        <span class="tag">OpenAPI</span>
+    <div class="split" style="margin-bottom:40px">
+      <h2>Selected work</h2>
+      <div>
+        <p class="lede-s">Four projects, each with the problem, what I did and what changed. Employer and client code is private, so I show architecture and results instead of screenshots.</p>
+        <div class="chips" role="group" aria-label="Filter projects by industry">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" type="button" data-filter="Railway" aria-pressed="false">Railway</button>
+          <button class="chip" type="button" data-filter="Healthcare" aria-pressed="false">Healthcare</button>
+          <button class="chip" type="button" data-filter="SaaS" aria-pressed="false">SaaS</button>
+          <button class="chip" type="button" data-filter="Telecom" aria-pressed="false">Telecom</button>
+        </div>
       </div>
     </div>
 
-    <div class="case">
-      <div class="case-head">
-        <h3>MyPathWay</h3>
-        <div class="dates">Jan 2024 – Nov 2025</div>
-      </div>
-      <div class="role">Vitalhub Innovation Labs · Software Engineer → Senior Software Engineer</div>
-      <div class="block">
-        <div class="label">The Problem</div>
-        <p>Patients, clinicians, and administrators needed a single, secure, NHS-compliant platform to
-          communicate and manage care — replacing a legacy patient portal with poor performance and no
-          mobile access.</p>
-      </div>
-      <div class="block">
-        <div class="label">My Role</div>
-        <ul>
-          <li>Led development of MyPathWay, a multi-portal healthcare platform, deployed live across 3 partner hospitals.</li>
-          <li>Redesigned and rebuilt the legacy patient portal in Java Spring Boot + Thymeleaf with a scalable second-layer architecture.</li>
-          <li>Built a mobile patient portal with Hyperview for faster access to health records and appointments.</li>
-          <li>Implemented MFA and NHS-compliant integrations; conducted code reviews and mentored junior engineers.</li>
-        </ul>
-      </div>
-      <div class="block">
-        <div class="label">Impact</div>
-        <p>Improved portal performance and reliability while meeting NHS regulatory requirements for data
-          privacy and security.</p>
-      </div>
-      <div class="tags">
-        <span class="tag">Java</span><span class="tag">Spring Boot</span><span class="tag">MongoDB</span>
-        <span class="tag">ReactJS</span><span class="tag">Thymeleaf</span><span class="tag">Hyperview</span>
-        <span class="tag">MFA</span><span class="tag">NHS Compliance</span>
-      </div>
-    </div>
+    <article class="case" data-tag="Railway">
+      <header class="case-head">
+        <div>
+          <h3>Spatial Asset Viewer</h3>
+          <p class="sub">Zedas GmbH, ARCADEA Group. Nov 2025 to now.</p>
+        </div>
+        <span class="tag">Railway</span>
+      </header>
+      <div class="case-body">
+        <div class="case-text">
+          <h4>The problem</h4>
+          <p>Customers in Germany and North America needed a real-time view of their railway infrastructure.</p>
+          <h4>What I did</h4>
+          <ul>
+            <li>Developed the viewer on Angular, TypeScript, Java 21 and Spring Boot 3.5, with Oracle Spatial for data, WebSockets for live updates and Keycloak for sign-in.</li>
+            <li>Built its frontend test suite from zero, then set a 70% coverage gate that CI enforces on every change.</li>
+          </ul>
+          <p class="result">A real-time platform in production use, with a frontend that can no longer slip below 70% coverage unnoticed.</p>
+        </div>
+        <figure class="viz">
+          <p class="viz-title">How the pieces fit together</p>
+          <svg viewBox="0 0 420 330" role="img" aria-labelledby="sav-t sav-d">
+            <title id="sav-t">Spatial Asset Viewer architecture</title>
+            <desc id="sav-d">An Angular browser app talks over WebSockets to a Java 21 Spring Boot 3.5 backend, which reads from Oracle Spatial. Keycloak handles sign-in for both the browser app and the backend.</desc>
+            <defs>
+              <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="d-arrow" d="M0 0 10 5 0 10z"/></marker>
+            </defs>
+            <rect class="d-box" x="10" y="10" width="250" height="62" rx="8"/>
+            <text class="d-t" x="26" y="37">Browser</text>
+            <text class="d-s" x="26" y="58">Angular, TypeScript</text>
 
-    <div class="case">
-      <div class="case-head">
-        <h3>APN Management &amp; Support Service System</h3>
-        <div class="dates">Aug 2022 – Dec 2023</div>
-      </div>
-      <div class="role">Mobitel (Pvt) Ltd · Associate Software Engineer → Software Engineer</div>
-      <div class="block">
-        <div class="label">The Problem</div>
-        <p>Mobitel's telecom APN management systems needed secure backend services, optimized database
-          architecture, and a streamlined internal support tool.</p>
-      </div>
-      <div class="block">
-        <div class="label">My Role</div>
-        <ul>
-          <li>Engineered backend services in Spring Boot, Java, and OracleDB with JWT-based authentication.</li>
-          <li>Designed and optimized database architecture across MySQL, OracleDB, and Informix.</li>
-          <li>Built and deployed a Support Service System (Spring Boot + ReactJS) for internal operations.</li>
-          <li>Automated promotion-validation workflows, reducing manual review errors.</li>
-        </ul>
-      </div>
-      <div class="tags">
-        <span class="tag">Spring Boot</span><span class="tag">Java</span><span class="tag">OracleDB</span>
-        <span class="tag">MySQL</span><span class="tag">JWT</span><span class="tag">ReactJS</span>
-      </div>
-    </div>
+            <line class="d-line" x1="135" y1="76" x2="135" y2="126" marker-start="url(#ah)" marker-end="url(#ah)"/>
+            <text class="d-l" x="150" y="106">WebSockets</text>
 
-    <div class="timeline-item">
-      <h4>Software Engineering Intern — Devy.io</h4>
-      <div class="dates">Jul 2021 – Jul 2022</div>
-      <p>Built and deployed full-stack applications with ReactJS, NodeJS, and MongoDB; automated data
-        collection with Puppeteer; built a budget-statement application with multi-currency support.</p>
+            <rect class="d-box d-hot" x="10" y="130" width="250" height="62" rx="8"/>
+            <text class="d-t" x="26" y="157">Backend</text>
+            <text class="d-s" x="26" y="178">Java 21, Spring Boot 3.5</text>
+
+            <line class="d-line" x1="135" y1="196" x2="135" y2="246" marker-end="url(#ah)"/>
+            <text class="d-l" x="150" y="226">Data</text>
+
+            <rect class="d-box" x="10" y="250" width="250" height="62" rx="8"/>
+            <text class="d-t" x="26" y="277">Oracle Spatial</text>
+            <text class="d-s" x="26" y="298">Spatial database</text>
+
+            <rect class="d-box" x="292" y="130" width="118" height="62" rx="8"/>
+            <text class="d-t" x="306" y="157">Keycloak</text>
+            <text class="d-s" x="306" y="178">Sign-in</text>
+            <line class="d-dash" x1="292" y1="161" x2="262" y2="161"/>
+            <path class="d-dash" d="M351 130V41H262"/>
+          </svg>
+        </figure>
+      </div>
+      <dl class="meta">
+        <dt>Stack</dt><dd>Angular, TypeScript, Java 21, Spring Boot 3.5, Oracle Spatial, WebSockets, Keycloak</dd>
+        <dt>Code</dt><dd>Private, employer-owned</dd>
+      </dl>
+    </article>
+
+    <article class="case" data-tag="Railway">
+      <header class="case-head">
+        <div>
+          <h3>Faster, safer delivery on Asset Touch</h3>
+          <p class="sub">Zedas GmbH, ARCADEA Group. Nov 2025 to now.</p>
+        </div>
+        <span class="tag">Railway</span>
+      </header>
+      <div class="case-body">
+        <div class="case-text">
+          <h4>The problem</h4>
+          <p>Asset Touch is an Angular and Nx monorepo of about 1,000 source files. It had no coverage gates, and its pull-request CI took about 11 minutes.</p>
+          <h4>What I did</h4>
+          <ul>
+            <li>Grew the test suite to about 5,000 Jest unit tests and put coverage gates on 19 projects.</li>
+            <li>Cut CI time to 1 to 3 minutes.</li>
+            <li>Added about 80 unit and contract tests to the Spring Boot backend, with a JaCoCo coverage gate in the Jenkins pipeline.</li>
+            <li>Found and fixed a Keycloak logout bug.</li>
+            <li>Introduced DevSecOps controls across 4 repositories: secret scanning, protected branches with required reviews, a docs-drift check and software bills of materials.</li>
+          </ul>
+          <p class="result">Pull-request CI went from about 11 minutes to 1 to 3. Two core libraries rose from 31% to 70% and from 73% to 90% coverage.</p>
+        </div>
+        <div>
+          <figure class="viz">
+            <p class="viz-title">Pull-request CI test time</p>
+            <ul class="cmp">
+              <li>
+                <div class="cmp-top"><span>Before</span><span>about 11 min</span></div>
+                <div class="track"><div class="fill fill-before" style="width:100%"></div></div>
+              </li>
+              <li>
+                <div class="cmp-top"><span>After</span><span>1 to 3 min</span></div>
+                <div class="track"><div class="fill fill-after" style="width:27%"></div></div>
+              </li>
+            </ul>
+            <button class="replay" type="button" id="replay">Replay</button>
+          </figure>
+          <figure class="viz">
+            <p class="viz-title">Coverage in two core libraries</p>
+            <ul class="cmp">
+              <li>
+                <div class="cmp-top"><span>First library</span><span>31% to 70%</span></div>
+                <div class="track"><div class="fill fill-after" style="width:70%"></div><div class="fill fill-before" style="width:31%"></div></div>
+              </li>
+              <li>
+                <div class="cmp-top"><span>Second library</span><span>73% to 90%</span></div>
+                <div class="track"><div class="fill fill-after" style="width:90%"></div><div class="fill fill-before" style="width:73%"></div></div>
+              </li>
+            </ul>
+            <div class="legend"><span><i style="background:#8693A4"></i>Before</span><span><i style="background:var(--signal)"></i>After</span></div>
+          </figure>
+        </div>
+      </div>
+      <div class="wide">
+        <h4 style="font-size:1rem;font-weight:700">Checks every change passes</h4>
+        <ol class="linemap">
+          <li><b>Commit</b><span>Secret scanning with gitleaks</span></li>
+          <li><b>Pull request</b><span>Unit tests with fast feedback</span></li>
+          <li><b>Quality gates</b><span>Coverage gates and a docs-drift check in CI</span></li>
+          <li><b>Review</b><span>Protected master branch with required reviews</span></li>
+          <li><b>Release</b><span>JaCoCo gate in Jenkins, SBOMs with CycloneDX and Dependency-Track</span></li>
+        </ol>
+      </div>
+      <dl class="meta">
+        <dt>Stack</dt><dd>Angular, Nx, Jest, Java 21, Spring Boot, JaCoCo, Jenkins, Keycloak, gitleaks, CycloneDX, Dependency-Track</dd>
+        <dt>Code</dt><dd>Private, employer-owned</dd>
+      </dl>
+    </article>
+
+    <article class="case" data-tag="Healthcare">
+      <header class="case-head">
+        <div>
+          <h3>MyPathWay</h3>
+          <p class="sub">Vitalhub Innovations Labs. Jan 2024 to Nov 2025. Senior Software Engineer.</p>
+        </div>
+        <span class="tag">Healthcare</span>
+      </header>
+      <div class="case-body">
+        <div class="case-text">
+          <h4>The problem</h4>
+          <p>Patients, clinicians and administrators needed one NHS platform to work together, and it had to meet NHS data-security requirements.</p>
+          <h4>What I did</h4>
+          <ul>
+            <li>Led development of MyPathWay, a multi-portal platform connecting patients, clinicians and administrators.</li>
+            <li>Added a Java Spring Boot service layer to the patient portal and maintained its React frontend, improving security and performance.</li>
+            <li>Delivered a new mobile patient portal with Hyperview, giving patients faster access to health records and appointments.</li>
+            <li>Implemented multi-factor authentication and NHS-compliant integrations.</li>
+            <li>Mentored junior engineers and led code reviews.</li>
+          </ul>
+          <p class="result">Patients got a mobile portal, and the platform met NHS data-security requirements through MFA and compliant integrations.</p>
+        </div>
+        <figure class="viz">
+          <p class="viz-title">Platform overview</p>
+          <svg viewBox="0 0 420 352" role="img" aria-labelledby="mp-t mp-d">
+            <title id="mp-t">MyPathWay platform overview</title>
+            <desc id="mp-d">Patients, clinicians and administrators use the MyPathWay platform, which includes a React and Spring Boot patient portal and a Hyperview mobile patient portal. The platform uses multi-factor authentication and NHS-compliant integrations.</desc>
+            <defs>
+              <marker id="ah2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path class="d-arrow" d="M0 0 10 5 0 10z"/></marker>
+            </defs>
+            <rect class="d-box" x="1" y="8" width="126" height="40" rx="20"/>
+            <text class="d-t" x="64" y="33" text-anchor="middle" style="font-size:14px">Patients</text>
+            <rect class="d-box" x="147" y="8" width="126" height="40" rx="20"/>
+            <text class="d-t" x="210" y="33" text-anchor="middle" style="font-size:14px">Clinicians</text>
+            <rect class="d-box" x="293" y="8" width="126" height="40" rx="20"/>
+            <text class="d-t" x="356" y="33" text-anchor="middle" style="font-size:14px">Administrators</text>
+            <line class="d-line" x1="64" y1="50" x2="64" y2="92" marker-end="url(#ah2)"/>
+            <line class="d-line" x1="210" y1="50" x2="210" y2="92" marker-end="url(#ah2)"/>
+            <line class="d-line" x1="356" y1="50" x2="356" y2="92" marker-end="url(#ah2)"/>
+
+            <rect class="d-box d-hot" x="1" y="96" width="418" height="132" rx="10"/>
+            <text class="d-t" x="18" y="122">MyPathWay platform</text>
+            <rect class="d-soft" x="16" y="136" width="388" height="36" rx="6"/>
+            <text class="d-s" x="28" y="159" style="fill:var(--ink)">Patient portal: React, Spring Boot service layer</text>
+            <rect class="d-soft" x="16" y="182" width="388" height="36" rx="6"/>
+            <text class="d-s" x="28" y="205" style="fill:var(--ink)">Mobile patient portal: Hyperview</text>
+
+            <line class="d-line" x1="100" y1="230" x2="100" y2="272" marker-end="url(#ah2)"/>
+            <line class="d-line" x1="320" y1="230" x2="320" y2="272" marker-end="url(#ah2)"/>
+            <rect class="d-box" x="1" y="276" width="198" height="68" rx="8"/>
+            <text class="d-t" x="16" y="304">Multi-factor</text>
+            <text class="d-t" x="16" y="324">authentication</text>
+            <rect class="d-box" x="221" y="276" width="198" height="68" rx="8"/>
+            <text class="d-t" x="236" y="304">NHS-compliant</text>
+            <text class="d-t" x="236" y="324">integrations</text>
+          </svg>
+        </figure>
+      </div>
+      <dl class="meta">
+        <dt>Stack</dt><dd>Java, Spring Boot, React, Hyperview, multi-factor authentication</dd>
+        <dt>Code</dt><dd>Private, employer-owned</dd>
+      </dl>
+    </article>
+
+    <article class="case" data-tag="SaaS">
+      <header class="case-head">
+        <div>
+          <h3>KyuPilot</h3>
+          <p class="sub">Multi-tenant SaaS for martial-arts academies. 2026.</p>
+        </div>
+        <span class="tag">SaaS</span>
+      </header>
+      <div class="case-body">
+        <div class="case-text">
+          <h4>The problem</h4>
+          <p>An existing single-tenant academy management app had to be rebuilt so it could be sold to many dojos, each with completely separate data.</p>
+          <h4>What I built</h4>
+          <ul>
+            <li>Families, recurring class schedules, split payments and registration numbers.</li>
+            <li>A rules-first attendance system with one-off sessions, and a guard against marking attendance for future dates.</li>
+            <li>Expenses, a profit summary and program revenue reports, with limits by branch.</li>
+            <li>Fixes from code review: cross-academy data access, and Supabase's 1,000-row limit handled with keyset paging.</li>
+          </ul>
+          <p class="result">I contributed to the team that took v1.2.0 to production. Isolation between academies is enforced by the database, not by app code.</p>
+          <dl class="meta">
+            <dt>My part</dt><dd>11 merged pull requests in a team project</dd>
+            <dt>Testing</dt><dd>5,000+ automated checks, including database tests for cross-academy and cross-branch isolation</dd>
+            <dt>Stack</dt><dd>Next.js 15, TypeScript, Supabase (PostgreSQL, Auth), Tailwind, Vitest, pnpm, Turborepo</dd>
+            <dt>Code</dt><dd>Private client repository</dd>
+          </dl>
+        </div>
+        <figure class="viz">
+          <p class="viz-title">How a request is organised</p>
+          <ol class="layers">
+            <li><b>Screen</b><span>Thin components that never call the database.</span></li>
+            <li><b>Hook</b><span>React state and nothing else.</span></li>
+            <li><b>Service</b><span>Business rules, with no framework imports.</span></li>
+            <li><b>Repository</b><span>The only layer that talks to Supabase.</span></li>
+            <li class="final"><b>PostgreSQL</b><span>Row-level security makes the final call, so one academy can never read another's data, whatever the app code does.</span></li>
+          </ol>
+        </figure>
+      </div>
+    </article>
+
+    <div class="compact" data-tag="Telecom">
+      <div>
+        <h3>APN Management and Support Service System</h3>
+        <p class="co">Mobitel (Pvt) Ltd. Aug 2022 to Dec 2023. Telecom.</p>
+      </div>
+      <ul>
+        <li>Built secure Spring Boot and Oracle backend services for enterprise APN (Access Point Name) management.</li>
+        <li>Built and deployed the Support Service System with Spring Boot and ReactJS, streamlining internal support operations.</li>
+        <li>Co-developed the CEB APN Management backend and added JWT authentication.</li>
+        <li>Optimised database design and query performance across MySQL, Oracle and Informix.</li>
+      </ul>
     </div>
   </div>
 </section>
 
-<section id="skills">
+<section class="callout sec-ink on-ink">
+  <div class="wrap callout-grid">
+    <div>
+      <h2>I build tools my team uses every day.</h2>
+      <p style="margin-top:18px">At Zedas I built <strong>4 custom Claude Code skills and hooks</strong> that a team of 5 uses daily. I use Claude Code and Cursor every day for AI-assisted development.</p>
+    </div>
+    <ul class="skillcards">
+      <li><b>Git workflow automation</b><span>Routine Git steps handled by a skill, so the team follows one consistent flow.</span></li>
+      <li><b>Liquibase analyser</b><span>Reviews database changelogs for the team.</span></li>
+      <li><b>Documentation that cannot drift</b><span>A CI check fails the build when the docs no longer match the code.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="experience">
   <div class="wrap">
-    <h3 class="section-title">Skills</h3>
-    <h2 class="section-heading">Technical toolkit</h2>
-    <div class="skills-grid">
-      <div class="skill-cat">
-        <h4>Languages &amp; Frameworks</h4>
-        <p>Java (8–21), Spring Boot, Angular, ReactJS, NodeJS, Thymeleaf, JSP, Hyperview, JavaScript, HTML/CSS</p>
+    <div class="split" style="margin-bottom:48px">
+      <h2>Experience</h2>
+      <p class="lede-s">Four years of steady progression, from intern to senior engineer.</p>
+    </div>
+
+    <ol class="rail">
+      <li class="stop now">
+        <div class="when">Nov 2025 to now<small>Remote, Germany-based team</small></div>
+        <div>
+          <h3>Consultant, Software Development</h3>
+          <p class="at">Zedas GmbH (ARCADEA Group)</p>
+          <ul>
+            <li>Developed the Spatial Asset Viewer, a real-time platform visualising railway infrastructure for customers in Germany and North America.</li>
+            <li>Grew Asset Touch's tests to about 5,000 Jest unit tests, added coverage gates to 19 projects and cut pull-request CI from about 11 minutes to 1 to 3.</li>
+            <li>Added about 80 unit and contract tests to the Spring Boot backend, and introduced DevSecOps controls across 4 repositories.</li>
+            <li>Built 4 custom Claude Code skills and hooks used daily by a team of 5.</li>
+            <li>Work with Product Owners and Business Analysts, turning requirements into technical designs.</li>
+          </ul>
+        </div>
+      </li>
+      <li class="stop">
+        <div class="when">Jan 2024 to Nov 2025<small>Sri Lanka</small></div>
+        <div>
+          <h3>Senior Software Engineer</h3>
+          <p class="at">Vitalhub Innovations Labs</p>
+          <ul>
+            <li>Led development of MyPathWay, an NHS multi-portal platform for patients, clinicians and administrators.</li>
+            <li>Added a Spring Boot service layer to the patient portal and delivered a new mobile patient portal with Hyperview.</li>
+            <li>Implemented multi-factor authentication and NHS-compliant integrations.</li>
+            <li>Mentored junior engineers and led code reviews.</li>
+          </ul>
+        </div>
+      </li>
+      <li class="stop">
+        <div class="when">Aug 2022 to Dec 2023<small>Sri Lanka</small></div>
+        <div>
+          <h3>Software Engineer</h3>
+          <p class="at">Mobitel (Pvt) Ltd</p>
+          <ul>
+            <li>Built secure Spring Boot and Oracle backend services for enterprise APN management.</li>
+            <li>Built and deployed the Support Service System with Spring Boot and ReactJS.</li>
+            <li>Optimised database design and query performance across MySQL, Oracle and Informix.</li>
+            <li>Co-developed the CEB APN Management backend, adding JWT authentication.</li>
+          </ul>
+        </div>
+      </li>
+      <li class="stop">
+        <div class="when">Oct 2021 to Jul 2022<small>Sri Lanka</small></div>
+        <div>
+          <h3>Software Engineering Intern</h3>
+          <p class="at">Devy.io</p>
+          <ul>
+            <li>Built full-stack apps in ReactJS, Node.js and MongoDB, including a multi-currency budget-statement app and a Puppeteer scraper that automated Airbnb data collection.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec sec-white" id="skills">
+  <div class="wrap">
+    <div class="split" style="margin-bottom:40px">
+      <h2>Skills</h2>
+      <p class="lede-s">What I'm strongest in, and what I've worked with beyond that.</p>
+    </div>
+    <ul class="strong">
+      <li><b>Java and Spring Boot</b><span>Java 21 and Spring Boot 3.5 at Zedas, Spring Boot at VitalHub and Mobitel</span></li>
+      <li><b>Angular and TypeScript</b><span>Spatial Asset Viewer and the Asset Touch monorepo</span></li>
+      <li><b>Testing</b><span>JUnit, Jest, JaCoCo and coverage gates in CI</span></li>
+      <li><b>Security and identity</b><span>Keycloak, JWT, multi-factor authentication and secret scanning</span></li>
+      <li><b>AI-assisted development</b><span>Claude Code and Cursor, with custom skills</span></li>
+    </ul>
+
+    <h3 class="alsoh">Also worked with</h3>
+    <div class="also">
+      <div><h3>Frameworks and APIs</h3><p>React, JavaScript, WebSockets, REST APIs</p></div>
+      <div><h3>Databases</h3><p>Oracle Database, MySQL, SQL, MongoDB, Liquibase</p></div>
+      <div><h3>DevOps and tools</h3><p>CI/CD, Jenkins, GitHub Actions, Docker, Git, Jira</p></div>
+      <div><h3>Ways of working</h3><p>Scrum, Agile, Kanban</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="education">
+  <div class="wrap split">
+    <h2>Education</h2>
+    <div>
+      <div class="edu">
+        <b>Bachelor of Science: Computer Science, Mathematics, Physics</b>
+        <span class="sm">University of Sri Jayewardenepura, Jan 2019 to Aug 2022</span>
       </div>
-      <div class="skill-cat">
-        <h4>Databases</h4>
-        <p>MySQL, MongoDB, OracleDB, Informix</p>
-      </div>
-      <div class="skill-cat">
-        <h4>DevOps &amp; CI/CD</h4>
-        <p>Jenkins pipelines, Docker, Git, Bitbucket, Jira</p>
-      </div>
-      <div class="skill-cat">
-        <h4>Architecture &amp; Integration</h4>
-        <p>Microservices, RESTful APIs, OpenAPI/Swagger contract design, WebSockets, Testcontainers</p>
-      </div>
-      <div class="skill-cat">
-        <h4>Security &amp; Identity</h4>
-        <p>Keycloak, JWT, Multi-Factor Authentication (MFA), NHS-compliant systems, Web Security</p>
-      </div>
-      <div class="skill-cat">
-        <h4>Practices</h4>
-        <p>Agile/Scrum, AI-assisted engineering (Claude, Cursor), IntelliJ IDEA</p>
-      </div>
-      <div class="skill-cat">
-        <h4>Languages</h4>
-        <p>English (Fluent), Sinhala (Native), Korean (Intermediate)</p>
+      <div class="edu">
+        <b>English, CEFR levels</b>
+        <table class="lang">
+          <thead><tr><th scope="col">Listening</th><th scope="col">Reading</th><th scope="col">Speaking</th><th scope="col">Interaction</th><th scope="col">Writing</th></tr></thead>
+          <tbody><tr><td>C2</td><td>C2</td><td>C1</td><td>C2</td><td>C1</td></tr></tbody>
+        </table>
       </div>
     </div>
   </div>
 </section>
 
-<section id="education" class="soft">
+<section class="sec sec-ink on-ink contact" id="contact">
   <div class="wrap">
-    <h3 class="section-title">Education &amp; Certifications</h3>
-    <h2 class="section-heading">Background</h2>
-    <div class="edu-item">
-      <h4>BSc, Physical Science — Computer Science, Mathematics, Physics</h4>
-      <p>University of Sri Jayawardenepura — 2022</p>
-    </div>
-    <div class="edu-item">
-      <h4>Certificate, Master Java Development</h4>
-      <p>Institute of Java and Software Engineering</p>
-    </div>
-    <div class="edu-item">
-      <h4>Introduction to Containers with Docker, Kubernetes &amp; OpenShift</h4>
-      <p>IBM</p>
+    <h2>Open to senior software engineering roles in Japan, Singapore and Europe.</h2>
+    <a class="mail" href="mailto:jananilavanga@gmail.com">jananilavanga@gmail.com</a>
+    <div class="row">
+      <a class="btn" href="mailto:jananilavanga@gmail.com">Email me</a>
+      <a class="btn btn-quiet" href="Janani_Rathnayake_CV.pdf">Download CV</a>
+      <a class="btn btn-quiet" href="https://www.linkedin.com/in/janani-rathnayake-190997">LinkedIn</a>
+      <a class="btn btn-quiet" href="https://github.com/Janani-9719">GitHub</a>
     </div>
   </div>
 </section>
 
-<footer id="contact">
+</main>
+
+<footer>
   <div class="wrap">
-    <p><strong>Let's talk.</strong></p>
-    <p>Open to Senior Software Engineer roles in Europe, Singapore, and Japan.</p>
-    <div class="links">
-      <a href="mailto:jananilavanga@gmail.com">jananilavanga@gmail.com</a>
-      <a href="https://www.linkedin.com/in/janani-rathnayake-190997" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/Janani-9719" target="_blank" rel="noopener">GitHub</a>
-    </div>
+    <span>&copy; 2026 Janani Rathnayake</span>
+    <span>Kalutara, Sri Lanka</span>
   </div>
 </footer>
 
+<script>
+(function () {
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var pool = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+  var els = document.querySelectorAll(".flaps[data-text]");
+  var cells = [];
+
+  els.forEach(function (el, row) {
+    var text = el.getAttribute("data-text").toUpperCase();
+    el.textContent = "";
+    for (var i = 0; i < text.length; i++) {
+      var c = document.createElement("span");
+      var ch = text.charAt(i);
+      c.className = "cell" + (ch === " " ? " cell-gap" : "");
+      c.textContent = ch === " " ? " " : ch;
+      el.appendChild(c);
+      if (ch !== " ") cells.push({ node: c, final: ch, start: row * 3 + i });
+    }
+  });
+
+  if (reduce || !cells.length) return;
+
+  cells.forEach(function (c) { c.node.textContent = pool.charAt(Math.floor(Math.random() * pool.length)); });
+
+  var tick = 0;
+  var timer = setInterval(function () {
+    var pending = 0;
+    cells.forEach(function (c) {
+      var settle = c.start + 8;
+      if (tick >= settle) { c.node.textContent = c.final; return; }
+      pending++;
+      if (tick >= c.start) c.node.textContent = pool.charAt(Math.floor(Math.random() * pool.length));
+    });
+    tick++;
+    if (!pending) clearInterval(timer);
+  }, 45);
+})();
+</script>
+<script>
+(function () {
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* stack explorer */
+  var data = {
+    browser: ["Browser", [
+      "Angular and TypeScript in the Spatial Asset Viewer and the Asset Touch monorepo. I built the viewer's frontend tests from zero to a 70% coverage gate.",
+      "React in the MyPathWay patient portal, plus a new mobile patient portal with Hyperview.",
+      "Earlier: ReactJS apps at Mobitel and Devy.io."]],
+    service: ["Service", [
+      "Java 21 and Spring Boot 3.5 at Zedas, with WebSockets for live railway data.",
+      "A Spring Boot service layer for the MyPathWay patient portal.",
+      "About 80 unit and contract tests added to a Spring Boot backend, with a JaCoCo gate in Jenkins.",
+      "Secure Spring Boot services for APN management at Mobitel."]],
+    data: ["Data", [
+      "Oracle Spatial behind the Spatial Asset Viewer.",
+      "Database design and query tuning across MySQL, Oracle and Informix at Mobitel.",
+      "A Liquibase analyser skill for the team's database changes.",
+      "PostgreSQL row-level security as the isolation layer in KyuPilot."]],
+    security: ["Security", [
+      "Keycloak sign-in in the railway platform, including a logout bug I found and fixed.",
+      "Multi-factor authentication and NHS-compliant integrations on MyPathWay.",
+      "JWT authentication on the CEB APN Management backend.",
+      "Secret scanning with gitleaks, protected branches and software bills of materials across 4 repositories."]],
+    pipeline: ["Pipeline", [
+      "Pull-request CI cut from about 11 minutes to 1 to 3.",
+      "Coverage gates on 19 projects in an Nx monorepo with about 5,000 Jest tests.",
+      "Jenkins and GitHub Actions pipelines with a docs-drift check that fails the build when docs fall behind.",
+      "Git workflow automation shared with the team as Claude Code skills."]]
+  };
+  var panel = document.getElementById("stackpanel");
+  var wrap = document.getElementById("stackbtns");
+  function show(k, animate) {
+    var d = data[k]; if (!panel || !d) return;
+    panel.innerHTML = "";
+    var h = document.createElement("h3"); h.textContent = d[0]; panel.appendChild(h);
+    var ul = document.createElement("ul");
+    d[1].forEach(function (t) { var li = document.createElement("li"); li.textContent = t; ul.appendChild(li); });
+    panel.appendChild(ul);
+    if (animate && !reduce) { panel.classList.remove("pop"); void panel.offsetWidth; panel.classList.add("pop"); }
+  }
+  if (wrap) {
+    show("browser", false);
+    wrap.addEventListener("click", function (e) {
+      var b = e.target.closest("button[data-layer]"); if (!b) return;
+      wrap.querySelectorAll("li").forEach(function (li) { li.classList.remove("on"); });
+      wrap.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+      b.parentNode.classList.add("on"); b.setAttribute("aria-pressed", "true");
+      show(b.getAttribute("data-layer"), true);
+    });
+  }
+
+  /* project filter */
+  var chips = document.querySelectorAll(".chip");
+  var items = document.querySelectorAll("[data-tag]");
+  chips.forEach(function (c) {
+    c.addEventListener("click", function () {
+      var f = c.getAttribute("data-filter");
+      chips.forEach(function (x) { x.setAttribute("aria-pressed", x === c ? "true" : "false"); });
+      items.forEach(function (it) { it.hidden = !(f === "all" || it.getAttribute("data-tag") === f); });
+    });
+  });
+
+  /* count-up and bar animation when scrolled into view */
+  var fills = document.querySelectorAll(".fill");
+  fills.forEach(function (f) { f.setAttribute("data-w", f.style.width); });
+  function setBars(root, on) {
+    root.querySelectorAll(".fill").forEach(function (f) { f.style.width = on ? f.getAttribute("data-w") : "0"; });
+  }
+  function countUp(el) {
+    var target = +el.getAttribute("data-count"), pre = el.getAttribute("data-prefix") || "";
+    var t0 = null, dur = 1100;
+    function step(ts) {
+      if (t0 === null) t0 = ts;
+      var p = Math.min(1, (ts - t0) / dur), v = Math.round(target * (1 - Math.pow(1 - p, 3)));
+      el.textContent = pre + v.toLocaleString("en-US");
+      if (p < 1) requestAnimationFrame(step);
+    }
+    requestAnimationFrame(step);
+  }
+  if (!reduce && "IntersectionObserver" in window) {
+    document.querySelectorAll(".viz").forEach(function (v) { if (v.querySelector(".fill")) setBars(v, false); });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        var el = en.target; io.unobserve(el);
+        if (el.hasAttribute("data-count")) countUp(el); else setTimeout(function () { setBars(el, true); }, 80);
+      });
+    }, { threshold: 0.4 });
+    document.querySelectorAll("[data-count]").forEach(function (n) { io.observe(n); });
+    document.querySelectorAll(".viz").forEach(function (v) { if (v.querySelector(".fill")) io.observe(v); });
+  }
+  var rp = document.getElementById("replay");
+  if (rp) rp.addEventListener("click", function () {
+    var v = rp.closest(".viz");
+    if (reduce) return;
+    setBars(v, false);
+    void v.offsetWidth;
+    setTimeout(function () { setBars(v, true); }, 60);
+  });
+})();
+</script>
 </body>
 </html>
